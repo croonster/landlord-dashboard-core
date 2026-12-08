@@ -1,0 +1,18 @@
+{
+  "taxYear": "2027-28",
+  "region": "rUK",
+  "personalAllowance": 1257000,
+  "personalAllowanceTaperFrom": 10000000,
+  "basicBandWidth": 3770000,
+  "additionalRateThreshold": 12514000,
+  "standardRates": { "basic": 0.2, "higher": 0.4, "additional": 0.45 },
+  "propertyRates": { "basic": 0.24, "higher": 0.44, "additional": 0.49 },
+  "financeCostReliefRate": 0.24,
+  "propertyAllowance": 100000,
+  "mtdThreshold": 3000000,
+  "sources": [
+    "https://www.gov.uk/government/publications/changes-to-tax-rates-for-property-savings-and-dividend-income/change-to-tax-rates-for-property-savings-and-dividend-income-technical-note",
+    "https://ttca.co.uk/autumn-budget-2026/"
+  ],
+  "notes": "England, Wales and NI. Property rates as announced at Budget 2026 (28 Oct 2026). Finance cost relief is given at the property basic rate; 24% assumed until the Finance Bill confirms it."
+}

@@ -1,0 +1,22 @@
+{
+  "name": "@croonster/landlord-config",
+  "version": "0.1.0",
+  "description": "Shared TypeScript settings for Landlord Dashboard repos",
+  "files": [
+    "tsconfig.base.json",
+    "tsconfig.react.json"
+  ],
+  "scripts": {
+    "build": "echo nothing to build",
+    "test": "echo no tests",
+    "typecheck": "echo ok"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/croonster/landlord-dashboard-core.git",
+    "directory": "packages/config"
+  }
+}

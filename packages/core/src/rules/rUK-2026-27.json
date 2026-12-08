@@ -1,0 +1,15 @@
+{
+  "taxYear": "2026-27",
+  "region": "rUK",
+  "personalAllowance": 1257000,
+  "personalAllowanceTaperFrom": 10000000,
+  "basicBandWidth": 3770000,
+  "additionalRateThreshold": 12514000,
+  "standardRates": { "basic": 0.2, "higher": 0.4, "additional": 0.45 },
+  "propertyRates": { "basic": 0.2, "higher": 0.4, "additional": 0.45 },
+  "financeCostReliefRate": 0.2,
+  "propertyAllowance": 100000,
+  "mtdThreshold": 5000000,
+  "sources": ["https://www.gov.uk/income-tax-rates"],
+  "notes": "Property income taxed at standard rates until 5 April 2027."
+}

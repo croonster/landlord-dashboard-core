@@ -1,0 +1,45 @@
+{
+  "name": "@croonster/landlord-store",
+  "version": "0.1.0",
+  "description": "Redux Toolkit store and RTK Query API shared by the web and mobile apps",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@croonster/landlord-core": "workspace:^"
+  },
+  "peerDependencies": {
+    "@reduxjs/toolkit": "^2.16.0",
+    "react": ">=19",
+    "react-redux": "^9.3.0"
+  },
+  "devDependencies": {
+    "@croonster/landlord-config": "workspace:*",
+    "@reduxjs/toolkit": "^2.16.0",
+    "@types/react": "^19.2.0",
+    "react": "^19.3.1",
+    "react-redux": "^9.3.1"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/croonster/landlord-dashboard-core.git",
+    "directory": "packages/store"
+  }
+}
